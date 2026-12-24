@@ -1,1 +1,1 @@
-![Kubernetes Architecture](images/kubernetes-architecture.png)
+![Kubernetes Architecture](images/kubernetes-architecture.svg)
